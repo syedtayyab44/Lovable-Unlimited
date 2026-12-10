@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Lovable Unlimited — Null Edition",
+  "version": "1.0.0",
+  "description": "A local-first prompt studio and workflow companion for Lovable.dev.",
+  "permissions": ["storage", "activeTab", "clipboardWrite"],
+  "host_permissions": ["https://lovable.dev/*", "https://*.lovable.dev/*"],
+  "action": {"default_title": "Lovable Unlimited", "default_popup": "popup.html"},
+  "background": {"service_worker": "background.js"},
+  "content_scripts": [{"matches": ["https://lovable.dev/*", "https://*.lovable.dev/*"], "js": ["content.js"], "run_at": "document_idle"}],
+  "options_page": "options.html",
+  "commands": {"_execute_action": {"suggested_key": {"default": "Alt+Shift+L"}, "description": "Open Lovable Unlimited"}}
+}

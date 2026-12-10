@@ -1,0 +1,1 @@
+chrome.runtime.onInstalled.addListener(()=>{chrome.storage.local.get('nullEditionData').then(d=>{if(!d.nullEditionData)chrome.storage.local.set({nullEditionData:{projects:[],history:[],sessions:[],schemaVersion:1}})})});
